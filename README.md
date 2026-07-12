@@ -301,6 +301,7 @@ If you find this work helpful for your research, please kindly consider citing o
 | `Radical` | [Bootstrapping autonomous driving radars with self-supervised learning](https://openaccess.thecvf.com/content/CVPR2024/html/Hao_Bootstrapping_Autonomous_Driving_Radars_with_Self-Supervised_Learning_CVPR_2024_paper.html) | CVPR 2024 | [![GitHub](https://img.shields.io/github/stars/yiduohao/Radical)](https://github.com/yiduohao/Radical) |
 | `RiCL` | [Leveraging Self-Supervised Instance Contrastive Learning for Radar Object Detection](https://arxiv.org/abs/2402.08427) | arXiv 2024 | []() |
 | `RSLM` | [Radar spectra-language model for automotive scene parsing](https://ieeexplore.ieee.org/abstract/document/10993898) | RADAR 2024 | []() |
+| `CRISP` | [CRISP: A Spatiotemporal Camera–Radar Backbone for Driving via Forecasting-Based World-Model Pretraining](https://arxiv.org/abs/2607.04541) | arXiv 2026 | []() |
 
 ### Incorporating Additional Sensors: With Event Camera
 
